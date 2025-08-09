@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-25T19:29:08 IST" name="Default suite" finished-at="2025-07-25T19:30:42 IST" duration-ms="93817">
+    <groups>
+    </groups>
+    <test started-at="2025-07-25T19:29:08 IST" name="Default test" finished-at="2025-07-25T19:30:42 IST" duration-ms="93817">
+      <class name="script.SigninAccount">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.SigninAccount@2ddc9a9f]" started-at="2025-07-25T19:29:52 IST" name="openApp" finished-at="2025-07-25T19:29:57 IST" duration-ms="4477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="signUp()[pri:0, instance:script.SigninAccount@2ddc9a9f]" started-at="2025-07-25T19:29:57 IST" name="signUp" finished-at="2025-07-25T19:30:02 IST" duration-ms="5310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signUp -->
+        <test-method is-config="true" signature="loginaccount(java.lang.reflect.Method)[pri:0, instance:script.SigninAccount@2ddc9a9f]" started-at="2025-07-25T19:29:57 IST" name="loginaccount" finished-at="2025-07-25T19:29:57 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void script.SigninAccount.signUp() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginaccount -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.SigninAccount@2ddc9a9f]" started-at="2025-07-25T19:30:02 IST" name="closeApp" finished-at="2025-07-25T19:30:02 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.SigninAccount -->
+      <class name="script.ViewProduct">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.ViewProduct@2e385cce]" started-at="2025-07-25T19:29:27 IST" name="openApp" finished-at="2025-07-25T19:29:29 IST" duration-ms="2051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method is-config="true" signature="loginaccount(java.lang.reflect.Method)[pri:0, instance:script.ViewProduct@2e385cce]" started-at="2025-07-25T19:29:29 IST" name="loginaccount" finished-at="2025-07-25T19:29:39 IST" duration-ms="9386" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void script.ViewProduct.productsearch() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginaccount -->
+        <test-method signature="productsearch()[pri:0, instance:script.ViewProduct@2e385cce]" started-at="2025-07-25T19:29:39 IST" name="productsearch" finished-at="2025-07-25T19:29:52 IST" duration-ms="13205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsearch -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.ViewProduct@2e385cce]" started-at="2025-07-25T19:29:52 IST" name="closeApp" finished-at="2025-07-25T19:29:52 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.ViewProduct -->
+      <class name="script.SearchProduct">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.SearchProduct@3c77d488]" started-at="2025-07-25T19:29:08 IST" name="openApp" finished-at="2025-07-25T19:29:11 IST" duration-ms="2311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method is-config="true" signature="loginaccount(java.lang.reflect.Method)[pri:0, instance:script.SearchProduct@3c77d488]" started-at="2025-07-25T19:29:11 IST" name="loginaccount" finished-at="2025-07-25T19:29:16 IST" duration-ms="5232" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void script.SearchProduct.productsearch() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginaccount -->
+        <test-method signature="productsearch()[pri:0, instance:script.SearchProduct@3c77d488]" started-at="2025-07-25T19:29:16 IST" name="productsearch" finished-at="2025-07-25T19:29:27 IST" duration-ms="11265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsearch -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.SearchProduct@3c77d488]" started-at="2025-07-25T19:29:27 IST" name="closeApp" finished-at="2025-07-25T19:29:27 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.SearchProduct -->
+      <class name="script.ViewWishList">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.ViewWishList@298a5e20]" started-at="2025-07-25T19:30:02 IST" name="openApp" finished-at="2025-07-25T19:30:07 IST" duration-ms="5279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method is-config="true" signature="loginaccount(java.lang.reflect.Method)[pri:0, instance:script.ViewWishList@298a5e20]" started-at="2025-07-25T19:30:07 IST" name="loginaccount" finished-at="2025-07-25T19:30:14 IST" duration-ms="6583" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void script.ViewWishList.viewWishList() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginaccount -->
+        <test-method signature="viewWishList()[pri:0, instance:script.ViewWishList@298a5e20]" started-at="2025-07-25T19:30:14 IST" name="viewWishList" finished-at="2025-07-25T19:30:20 IST" duration-ms="5673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewWishList -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.ViewWishList@298a5e20]" started-at="2025-07-25T19:30:20 IST" name="closeApp" finished-at="2025-07-25T19:30:20 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.ViewWishList -->
+      <class name="script.AddWishlist">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.AddWishlist@2a7f1f10]" started-at="2025-07-25T19:30:20 IST" name="openApp" finished-at="2025-07-25T19:30:28 IST" duration-ms="8568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method is-config="true" signature="loginaccount(java.lang.reflect.Method)[pri:0, instance:script.AddWishlist@2a7f1f10]" started-at="2025-07-25T19:30:28 IST" name="loginaccount" finished-at="2025-07-25T19:30:35 IST" duration-ms="6630" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void script.AddWishlist.productsearch() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginaccount -->
+        <test-method signature="productsearch()[pri:0, instance:script.AddWishlist@2a7f1f10]" started-at="2025-07-25T19:30:35 IST" name="productsearch" finished-at="2025-07-25T19:30:42 IST" duration-ms="7169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsearch -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.AddWishlist@2a7f1f10]" started-at="2025-07-25T19:30:42 IST" name="closeApp" finished-at="2025-07-25T19:30:42 IST" duration-ms="114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.AddWishlist -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
